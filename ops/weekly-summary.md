@@ -1,45 +1,32 @@
-# Weekly summary (2026-11-22)
+# Weekly summary (2026-11-29)
 
-- Posts: 37. Reach 9348 total, 252 average. Shares 74. Saves 9.
-- Best: Fri 20 Nov "Most qualified crossfit coach in the world. Undefeated. Unemployed. Un" (reach 863, shares 20, saves 1)
-- Worst: Tue 17 Nov "Coach: "Count your own reps."" (reach 0, shares 0, saves 0)
+- Posts: 24. Reach 7735 total, 322 average. Shares 80. Saves 9.
+- Best: Tue 24 Nov "CrossFit doesn’t build character. It builds a reliance on KT tape and " (reach 1236, shares 17, saves 3)
+- Worst: Mon 23 Nov "(no caption)" (reach 0, shares 0, saves 0)
 
 | Sent (Melbourne) | Hook | Media | Reach | Shares | Saves | Other metrics |
 |---|---|---|---|---|---|---|
-| Mon 16 Nov 11:50 | Your WOD should come with a plan. | image | 193 | 0 | 0 | averageTimeWatched=2.65, comments=0, engagementRate=0.52, reactions=1, totalTimeWatched=8.8, views=224 |
-| Mon 16 Nov 12:31 | Stop going 100% every class. | image | 152 | 0 | 0 | comments=0, engagementRate=0.66, follows=0, reactions=1, views=382 |
-| Mon 16 Nov 14:59 | (no caption) | image | 164 | 0 | 0 | comments=1, engagementRate=1.84, reactions=3, views=187 |
-| Mon 16 Nov 14:59 | (no caption) | image | 149 | 0 | 0 | comments=0, engagementRate=0.68, reactions=1, views=174 |
-| Mon 16 Nov 15:00 | (no caption) | image | 144 | 0 | 0 | comments=0, engagementRate=0.7, reactions=1, views=167 |
-| Mon 16 Nov 18:30 | (no caption) | image | 168 | 0 | 0 | comments=0, engagementRate=0.65, reactions=1, views=190 |
-| Tue 17 Nov 11:17 | Your Fran is lost in the first 21. | image | 276 | 1 | 2 | averageTimeWatched=8.06, comments=0, engagementRate=2.9, reactions=5, totalTimeWatched=39.1, views=430 |
-| Tue 17 Nov 13:32 | Peak physical condition. Structurally a renovator’s delight. 🏚️ Tag th | image | 757 | 17 | 2 | comments=0, engagementRate=8.19, follows=0, reactions=39, views=1719 |
-| Tue 17 Nov 16:02 | Coach: "Count your own reps." | image | 0 | 0 | 0 | - |
-| Tue 17 Nov 18:31 | (no caption) | image | 291 | 0 | 0 | comments=1, engagementRate=0.69, reactions=2, views=338 |
-| Tue 17 Nov 19:09 | Most people scale wrong. They scale the weight, not the workout. | image | 105 | 0 | 0 | comments=0, engagementRate=0.95, follows=0, reactions=1, views=277 |
-| Wed 18 Nov 05:42 | Your first 400 is ruining your Helen. | image | 215 | 0 | 0 | averageTimeWatched=3.69, comments=0, engagementRate=0.93, reactions=2, totalTimeWatched=14.1, views=278 |
-| Wed 18 Nov 09:15 | That number from 2014 lives in my head rent-free. | video | 537 | 7 | 0 | averageTimeWatched=6.08, comments=1, engagementRate=2.98, reactions=8, totalTimeWatched=56.34, views=726 |
-| Wed 18 Nov 12:49 | (no caption) | video | 110 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=128 |
-| Wed 18 Nov 13:45 | (no caption) | image | 97 | 0 | 0 | comments=0, engagementRate=1.03, reactions=1, views=105 |
-| Wed 18 Nov 16:01 | Every box has one: "Taking it easy." | image | 263 | 1 | 1 | comments=0, engagementRate=1.14, follows=0, reactions=1, views=408 |
-| Wed 18 Nov 18:30 | (no caption) | image | 103 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=116 |
-| Wed 18 Nov 20:02 | (no caption) | image | 0 | 0 | 0 | - |
-| Thu 19 Nov 11:38 | Your DT dies in your grip. | image | 196 | 0 | 1 | averageTimeWatched=2.86, comments=0, engagementRate=1.53, reactions=2, totalTimeWatched=9.69, views=245 |
-| Thu 19 Nov 15:44 | (no caption) | image | 73 | 0 | 0 | comments=0, engagementRate=1.52, reactions=1, views=84 |
-| Thu 19 Nov 15:44 | (no caption) | image | 60 | 0 | 0 | comments=0, engagementRate=1.89, reactions=1, views=67 |
-| Thu 19 Nov 15:44 | (no caption) | image | 56 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=64 |
-| Thu 19 Nov 15:45 | (no caption) | video | 53 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=63 |
-| Thu 19 Nov 16:02 | Partner WOD: "We'll split it 50/50." | image | 636 | 2 | 0 | comments=1, engagementRate=2.04, follows=0, reactions=10, views=1060 |
-| Thu 19 Nov 18:31 | (no caption) | image | 0 | 0 | 0 | - |
-| Thu 19 Nov 21:10 | Every box has both of these. If you can’t spot them, it’s you. | image | 603 | 11 | 0 | comments=2, engagementRate=6.97, follows=0, reactions=29, views=1354 |
-| Fri 20 Nov 09:13 | Thomas has seen some things at the box  | image | 561 | 13 | 1 | comments=0, engagementRate=6.77, follows=0, reactions=24, views=1176 |
-| Fri 20 Nov 16:00 | The whiteboard. Everyone: 8:42, 9:15, 9:30. | image | 654 | 0 | 0 | comments=2, engagementRate=0.76, follows=0, reactions=3, views=1055 |
-| Fri 20 Nov 17:58 | Grace is lost in the reset. | image | 176 | 0 | 1 | averageTimeWatched=4.3, comments=0, engagementRate=1.7, reactions=2, totalTimeWatched=13.03, views=226 |
-| Fri 20 Nov 18:31 | (no caption) | image | 0 | 0 | 0 | - |
-| Sat 21 Nov 10:49 | Most qualified crossfit coach in the world. Undefeated. Unemployed. Un | image | 863 | 20 | 1 | comments=0, engagementRate=8.92, follows=0, reactions=51, views=1636 |
-| Sat 21 Nov 16:01 | Warm-up row. "Easy pace." | image | 413 | 0 | 0 | comments=0, engagementRate=0.73, follows=0, reactions=3, views=636 |
-| Sat 21 Nov 18:31 | (no caption) | image | 324 | 0 | 0 | comments=1, engagementRate=0.66, reactions=2, views=367 |
-| Sun 22 Nov 16:00 | Coach: "Quick finisher." | image | 697 | 2 | 0 | comments=0, engagementRate=2.15, follows=0, reactions=13, views=1142 |
-| Sun 22 Nov 18:30 | (no caption) | image | 259 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=283 |
-| Mon 23 Nov 05:31 | (no caption) | image | 0 | 0 | 0 | - |
-| Mon 23 Nov 07:31 | Push press, then 21-15-9. Push-ups decide it. | video | 0 | 0 | 0 | - |
+| Mon 23 Nov 10:21 | (no caption) | video | 210 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=225 |
+| Mon 23 Nov 15:55 | Every CrossFit box has this athlete. Not quite Rx, never scales, still | video | 953 | 17 | 1 | averageTimeWatched=8.69, comments=0, engagementRate=3.67, reactions=16, totalTimeWatched=140.3, views=1183 |
+| Mon 23 Nov 16:01 | You hit a PR. Victory lap. | image | 593 | 8 | 0 | comments=1, engagementRate=2.7, follows=0, reactions=7, views=959 |
+| Mon 23 Nov 18:30 | (no caption) | image | 0 | 0 | 0 | NO METRICS (Buffer has none yet: too recent, expired Story or deleted post; not a zero) |
+| Tue 24 Nov 11:14 | Your fitness runs out before your strength does. | image | 142 | 1 | 1 | comments=0, engagementRate=4.23, follows=0, reactions=4, views=372 |
+| Tue 24 Nov 16:01 | Partner WOD. "Quick breather." | image | 381 | 0 | 0 | comments=0, engagementRate=0.79, follows=0, reactions=3, views=600 |
+| Tue 24 Nov 18:31 | (no caption) | image | 0 | 0 | 0 | NO METRICS (Buffer has none yet: too recent, expired Story or deleted post; not a zero) |
+| Wed 25 Nov 08:11 | CrossFit doesn’t build character. It builds a reliance on KT tape and  | image | 1236 | 17 | 3 | comments=0, engagementRate=4.13, follows=0, reactions=30, views=2637 |
+| Wed 25 Nov 08:18 | (no caption) | image | 181 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=199 |
+| Wed 25 Nov 16:00 | Every box has both. | image | 400 | 1 | 0 | comments=0, engagementRate=1, follows=0, reactions=3, views=641 |
+| Wed 25 Nov 16:17 | (no caption) | image | 131 | 0 | 0 | comments=0, engagementRate=0.81, reactions=1, views=139 |
+| Wed 25 Nov 18:31 | (no caption) | image | 140 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=152 |
+| Wed 25 Nov 20:01 | (no caption) | image | 57 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=59 |
+| Thu 26 Nov 16:01 | Coach: "EMOM. Plenty of rest built in." | image | 390 | 7 | 0 | comments=0, engagementRate=3.59, follows=0, reactions=7, views=635 |
+| Thu 26 Nov 18:31 | (no caption) | image | 261 | 0 | 0 | comments=1, engagementRate=0.39, reactions=1, views=306 |
+| Fri 27 Nov 08:34 | Not everyone gets a muscle-up. Some of us just get to watch someone el | image | 650 | 15 | 0 | comments=0, engagementRate=5.54, follows=0, reactions=21, views=1400 |
+| Fri 27 Nov 16:02 | Partner WOD: "I'll take the row." | image | 730 | 10 | 1 | comments=0, engagementRate=3.01, follows=0, reactions=11, views=1114 |
+| Fri 27 Nov 18:31 | (no caption) | image | 0 | 0 | 0 | NO METRICS (Buffer has none yet: too recent, expired Story or deleted post; not a zero) |
+| Sat 28 Nov 16:00 | Coach: "Okay, quick explanation." | image | 222 | 0 | 0 | comments=0, engagementRate=0.45, follows=0, reactions=1, views=356 |
+| Sat 28 Nov 18:30 | (no caption) | image | 312 | 0 | 0 | comments=0, engagementRate=0.34, reactions=1, views=347 |
+| Sun 29 Nov 11:21 | Coaches don’t program pain. We program character. Then we laugh about  | image | 585 | 4 | 3 | comments=0, engagementRate=3.59, follows=0, reactions=14, views=1117 |
+| Sun 29 Nov 18:30 | (no caption) | image | 147 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=168 |
+| Mon 30 Nov 05:31 | (no caption) | image | 14 | 0 | 0 | comments=0, engagementRate=0, reactions=0, views=31 |
+| Mon 30 Nov 07:31 | Strict pull-ups, then 15 minutes. Toes-to-bar decide it. | video | 0 | 0 | 0 | NO METRICS (Buffer has none yet: too recent, expired Story or deleted post; not a zero) |
