@@ -1,0 +1,75 @@
+{
+ "format": "pace",
+ "label": "How to pace it",
+ "hook": [
+  "The first",
+  "27 calories",
+  "decide your 15.5."
+ ],
+ "workout": {
+  "kicker": "Open 15.5, for time",
+  "lines": [
+   "27-21-15-9",
+   "Calorie row",
+   "Thrusters 43/30 kg"
+  ]
+ },
+ "headline": [
+  "Pace it like this:",
+  "about 9:45 RX."
+ ],
+ "note": "Example RX split. Target 8:30 to 11:30",
+ "seg_names": [
+  "Calorie row",
+  "Thrusters",
+  "Transitions"
+ ],
+ "rows": [
+  {
+   "label": "27",
+   "segs": [
+    95,
+    110,
+    12
+   ]
+  },
+  {
+   "label": "21",
+   "segs": [
+    75,
+    85,
+    10
+   ]
+  },
+  {
+   "label": "15",
+   "segs": [
+    55,
+    60,
+    8
+   ]
+  },
+  {
+   "label": "9",
+   "segs": [
+    35,
+    35,
+    6
+   ]
+  }
+ ],
+ "rules_title": "Three rules.",
+ "rules": [
+  "Row the 27 steady. Sprint only the 9.",
+  "Break the 27 thrusters early: 10, 9, 8.",
+  "15.5 is lost redlining the first row."
+ ],
+ "end": [
+  "Pacing like this",
+  "comes with every workout."
+ ],
+ "end_sub": [
+  "Daily program. 7 days free.",
+  "Link in bio."
+ ]
+}

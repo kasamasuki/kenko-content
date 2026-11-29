@@ -1,0 +1,39 @@
+{
+ "format": "timer",
+ "label": "This week's workout",
+ "hook": [
+  "Strict pull-ups.",
+  "Then 15 minutes."
+ ],
+ "steps": [
+  {
+   "clock": "0:00",
+   "text": "Run 200. Easy. Breathe."
+  },
+  {
+   "clock": "0:50",
+   "text": "Toes-to-bar in 2 sets."
+  },
+  {
+   "clock": "1:25",
+   "text": "Wall balls. Unbroken."
+  },
+  {
+   "clock": "8:00",
+   "text": "Halfway. Same round pace."
+  },
+  {
+   "clock": "13:00",
+   "text": "Two minutes left. Now push."
+  },
+  {
+   "clock": "15:00",
+   "text": "Time. Count rounds."
+  }
+ ],
+ "step_dur": 1.6,
+ "end": [
+  "Reply with",
+  "your rounds."
+ ]
+}

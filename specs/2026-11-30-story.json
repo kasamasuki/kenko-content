@@ -1,0 +1,6 @@
+{
+  "kicker": "Quick one",
+  "lines": ["What's your", "15.5 time?"],
+  "options": ["A. Under 9:00", "B. 9:00 to 11:00", "C. 11:00 to 14:00", "D. Still on the rower"],
+  "ask": "Reply with A, B, C or D."
+}

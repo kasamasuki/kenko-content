@@ -1,0 +1,26 @@
+{
+  "kicker": "Workout of the week",
+  "title": "Pull, then 15 minutes.",
+  "parts": [
+    {
+      "name": "Strength",
+      "detail": "Strict pull-up",
+      "lines": [
+        "5 x 3, rest 2 min",
+        "Add load only if every rep is clean"
+      ]
+    },
+    {
+      "name": "Metcon",
+      "detail": "AMRAP 15 min",
+      "lines": [
+        "200m run",
+        "10 toes-to-bar",
+        "15 wall balls 9/6kg"
+      ]
+    }
+  ],
+  "feel": "Steady, no standing still. Aim for 6 to 8 rounds.",
+  "scale": "Scale: banded pull-ups, knee raises, 6/4kg ball.",
+  "ask": "Reply with your rounds."
+}
