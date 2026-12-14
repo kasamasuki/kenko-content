@@ -1,13 +1,10 @@
-# Weekly summary (2026-12-06)
+# Weekly summary (2026-12-14)
 
-- Posts: 5. Reach 2669 total, 533 average. Shares 132. Saves 5.
-- Best: Wed 02 Dec "40 yr old: “I can keep up with the young buck in this WOD” " (reach 881, shares 83, saves 3)
-- Worst: Mon 30 Nov "(no caption)" (reach 0, shares 0, saves 0)
+- Posts: 2. Reach 1784 total, 892 average. Shares 47. Saves 6.
+- Best: Wed 09 Dec "Rest day: 18 holes, 8 beers, a parmy. Recovery: elite." (reach 1242, shares 41, saves 3)
+- Worst: Sat 12 Dec "Every rep you cut, every round you “miscounted”, every Rx you didn’t e" (reach 542, shares 6, saves 3)
 
 | Sent (Melbourne) | Hook | Media | Reach | Shares | Saves | Other metrics |
 |---|---|---|---|---|---|---|
-| Mon 30 Nov 15:08 | We don’t ask much in CrossFit. Wipe the bar. Count your reps. Wear deo | image | 814 | 30 | 1 | comments=2, engagementRate=8.23, follows=0, reactions=33, views=1806 |
-| Mon 30 Nov 16:00 | Partner WOD: "Keep going, you've got this!" | image | 387 | 1 | 0 | comments=0, engagementRate=1.03, follows=0, reactions=3, views=631 |
-| Mon 30 Nov 18:30 | (no caption) | image | 0 | 0 | 0 | NO METRICS (Buffer has none yet: too recent, expired Story or deleted post; not a zero) |
-| Wed 02 Dec 11:22 | 40 yr old: “I can keep up with the young buck in this WOD”  | video | 881 | 83 | 3 | averageTimeWatched=7.78, comments=4, engagementRate=13.73, reactions=31, totalTimeWatched=122.09, views=1283 |
-| Thu 03 Dec 16:28 | CrossFitters will read medical advice, nod respectfully, and then do M | image | 587 | 18 | 1 | comments=0, engagementRate=4.43, follows=0, reactions=7, views=1344 |
+| Wed 09 Dec 16:14 | Rest day: 18 holes, 8 beers, a parmy. Recovery: elite. | image | 1242 | 41 | 3 | comments=2, engagementRate=9.58, follows=0, reactions=69, views=2532 |
+| Sat 12 Dec 13:20 | Every rep you cut, every round you “miscounted”, every Rx you didn’t e | image | 542 | 6 | 3 | comments=0, engagementRate=5.17, follows=0, reactions=18, views=1225 |
